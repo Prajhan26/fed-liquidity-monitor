@@ -1,0 +1,29 @@
+# API Keys - NEVER commit these!
+.env
+*.env
+
+# History files
+.fed_monitor_history.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Output files
+*_output.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
